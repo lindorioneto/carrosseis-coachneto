@@ -977,3 +977,47 @@ def svg_escaladedor(w=820, h=380):
 
 
 GRAPHICS["escaladedor"] = svg_escaladedor
+
+
+def svg_musculos(w=820, h=544):
+    """Os musculos que sustentam a lombar e os exercicios que os fortalecem.
+    Tres linhas: grupo muscular -> exercicios -> o que ele faz."""
+    linhas = [("LOMBAR · ERETORES E MULTÍFIDOS", "Extensão lombar e terra", "a musculatura ao lado da coluna"),
+              ("ABDOMINAIS E OBLÍQUOS", "Prancha e prancha lateral", "a cinta natural do tronco"),
+              ("GLÚTEOS", "Ponte e agachamento", "a base que sustenta o quadril")]
+    out = []
+    for i, (rot, ex, papel) in enumerate(linhas):
+        y = 4 + i * 180
+        out.append(f'<rect x="0" y="{y}" width="{w}" height="164" fill="{C["panel"]}"/>')
+        out.append(f'<rect x="0" y="{y}" width="8" height="164" fill="{C["orange"]}"/>')
+        out.append(f'<text x="44" y="{y+44}" fill="{C["muted"]}" font-family="Mono" font-size="24" '
+                   f'letter-spacing="2">{rot}</text>')
+        out.append(f'<text x="44" y="{y+98}" fill="{C["orange"]}" font-family="Archivo" font-weight="800" '
+                   f'font-size="50">{ex}</text>')
+        out.append(f'<text x="44" y="{y+140}" fill="{C["white"]}" font-family="Archivo" font-weight="700" '
+                   f'font-size="30">{papel}</text>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  {"".join(out)}
+</svg>'''
+
+
+GRAPHICS["musculos"] = svg_musculos
+
+
+def svg_prevencao(w=820, h=400):
+    """Steffens 2016 (JAMA Intern Med, 21 ensaios, >30 mil pessoas): quem fez
+    exercicio teve 35% menos chance de ter uma crise de dor lombar.
+    Um numero so, leitura direta."""
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="40" y="190" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="190">−35%</text>
+  <text x="40" y="268" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">de chance de ter uma crise</text>
+  <text x="40" y="318" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">de dor lombar, em quem treina</text>
+  <text x="40" y="{h-10}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">21 ESTUDOS · MAIS DE 30 MIL PESSOAS</text>
+</svg>'''
+
+
+GRAPHICS["prevencao"] = svg_prevencao
