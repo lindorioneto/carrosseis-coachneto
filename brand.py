@@ -921,3 +921,59 @@ def svg_semanagestante(w=820, h=440):
 
 
 GRAPHICS["semanagestante"] = svg_semanagestante
+
+
+
+def svg_disco(w=820, h=500):
+    """Brinjikji 2015 (AJNR): desgaste de disco em pessoas SEM dor lombar.
+    37% aos 20 anos, 96% aos 80. Duas barras, leitura direta."""
+    base, esc, bw = 380, 2.7, 230
+    barras = [("20 ANOS", 37, 140, False), ("80 ANOS", 96, 450, True)]
+    out = []
+    for rot, v, x, destaque in barras:
+        alt = v * esc
+        cor = C["orange"] if destaque else C["ember"]
+        cv = C["white"] if destaque else C["muted"]
+        out.append(f'<rect x="{x}" y="{base-alt:.0f}" width="{bw}" height="{alt:.0f}" fill="{cor}"/>')
+        out.append(f'<text x="{x+bw/2}" y="{base-alt-22:.0f}" fill="{cv}" font-family="Archivo" '
+                   f'font-weight="800" font-size="64" text-anchor="middle">{v}%</text>')
+        out.append(f'<text x="{x+bw/2}" y="{base+46}" fill="{cv}" font-family="Mono" '
+                   f'font-size="26" letter-spacing="2" text-anchor="middle">{rot}</text>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <line x1="100" y1="{base}" x2="{w-100}" y2="{base}" stroke="{C['line']}" stroke-width="2"/>
+  {"".join(out)}
+  <text x="{w/2}" y="{h-8}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2" text-anchor="middle">TÊM DESGASTE NO DISCO, MESMO SEM DOR</text>
+</svg>'''
+
+
+GRAPHICS["disco"] = svg_disco
+
+
+def svg_escaladedor(w=820, h=380):
+    """Hayden 2021 (Cochrane, 249 ensaios): exercicio reduziu a dor lombar
+    cronica em cerca de 15 pontos numa escala de 0 a 100."""
+    x0, x1, y = 40, 780, 210
+    larg = x1 - x0
+    out = [f'<rect x="{x0}" y="{y}" width="{larg}" height="34" fill="{C["line"]}"/>',
+           f'<rect x="{x0}" y="{y}" width="{larg*0.15:.0f}" height="34" fill="{C["orange"]}"/>']
+    for v in range(0, 101, 10):
+        xx = x0 + larg * v / 100
+        out.append(f'<line x1="{xx:.0f}" y1="{y+40}" x2="{xx:.0f}" y2="{y+52}" stroke="{C["dim"]}" stroke-width="2"/>')
+        if v % 50 == 0:
+            out.append(f'<text x="{xx:.0f}" y="{y+84}" fill="{C["muted"]}" font-family="Mono" font-size="22" '
+                       f'text-anchor="middle">{v}</text>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="{x0}" y="120" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="120">−15</text>
+  <text x="{x0+300}" y="80" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="32">pontos de dor</text>
+  <text x="{x0+300}" y="120" fill="{C['muted']}" font-family="Archivo" font-weight="700"
+        font-size="32">numa escala de 0 a 100</text>
+  {"".join(out)}
+  <text x="{x0}" y="{h-10}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">ESCALA DE DOR</text>
+</svg>'''
+
+
+GRAPHICS["escaladedor"] = svg_escaladedor
