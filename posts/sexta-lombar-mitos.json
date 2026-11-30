@@ -1,0 +1,94 @@
+{
+  "slug": "024-mitos-e-verdades-dor-lombar",
+  "cor": "vinho",
+  "legenda": "DOR LOMBAR: 5 MITOS E VERDADES\n\nFechando a semana da dor lombar. Cinco frases que mais circulam sobre dor nas costas e treino, e o que os estudos mostram sobre cada uma.\n\n1. \"COM DOR NAS COSTAS, O MELHOR É FICAR DE REPOUSO\"\nMITO. Numa revisão Cochrane com 10 ensaios, na dor lombar aguda, quem foi orientado a se manter ativo teve um pouco menos de dor e se movimentou melhor do que quem foi orientado a ficar de cama. Movimento, dentro do que a dor permite, ajuda a recuperar.\n\n2. \"MUSCULAÇÃO AJUDA QUEM TEM DOR LOMBAR\"\nVERDADE. Comparando 89 estudos, a musculação e o core foram os que mais melhoraram o dia a dia de quem tem dor lombar. E o exercício, no geral, reduziu a dor em cerca de 15 pontos numa escala de 0 a 100.\n\n3. \"CINTA LOMBAR PROTEGE A COLUNA\"\nMITO. Nos estudos de prevenção, a cinta não reduziu as crises de dor lombar. E a OMS não recomenda cintas e coletes como tratamento de rotina. O que reduziu as crises foi o exercício, não o acessório.\n\n4. \"TREINAR AJUDA A EVITAR A PRÓXIMA CRISE\"\nVERDADE. Em 21 estudos com mais de 30 mil pessoas, quem fez exercício teve 35% menos chance de ter uma crise de dor lombar. Só receber orientação sobre postura, sem treinar, não reduziu.\n\n5. \"ALONGAR RESOLVE A DOR LOMBAR\"\nMITO. Na comparação de 89 estudos, o alongamento sozinho não foi melhor do que não fazer exercício, nem para a dor, nem para o dia a dia. Alongar pode fazer parte do treino, mas os melhores resultados vieram da musculação, do core e do Pilates.\n\nQual dessas você já ouviu? Conta aqui nos comentários.\n\nImportante: dor com febre, perda de força ou formigamento que piora nas pernas, alteração para urinar ou evacuar, ou depois de uma queda ou pancada, precisa de avaliação médica antes de treinar.\n\nTem dor nas costas e quer voltar a treinar com segurança? A consultoria on-line monta o treino de força para a sua coluna, com a carga subindo no ritmo que o seu corpo responde. Link na bio.\n\n#musculacao #dorlombar #dornascostas #mitoouverdade #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "24",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 24",
+      "titulo": "[Mito ou verdade?]\nDor lombar",
+      "sub": "Cinco frases que mais circulam sobre dor nas costas e treino, e o que os estudos mostram.",
+      "foto": "barrafrente.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Com dor nas costas, o melhor é ficar de repouso",
+      "corpo": "Revisão Cochrane, 10 ensaios: na dor lombar aguda, quem se manteve ativo teve um pouco menos de dor e se movimentou melhor do que quem ficou de cama.",
+      "destaque": "Movimento, dentro do que a dor permite, ajuda a recuperar.",
+      "foto": "barraacima.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "VERDADE",
+      "fala": "Musculação ajuda quem tem dor lombar",
+      "corpo": "Comparando 89 estudos, a musculação e o core foram os que mais melhoraram o dia a dia de quem tem dor lombar.",
+      "destaque": "E o exercício, no geral, reduziu a dor em cerca de 15 pontos numa escala de 0 a 100.",
+      "foto": "supino.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Cinta lombar protege a coluna",
+      "corpo": "Nos estudos de prevenção, a cinta não reduziu as crises de dor lombar. A OMS não recomenda cintas e coletes como tratamento de rotina.",
+      "destaque": "O que reduziu as crises foi o exercício, não o acessório.",
+      "foto": "remadahalter.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "VERDADE",
+      "fala": "Treinar ajuda a evitar a próxima crise",
+      "corpo": "21 estudos, mais de 30 mil pessoas: quem fez exercício teve 35% menos chance de ter uma crise de dor lombar.",
+      "destaque": "Só receber orientação sobre postura, sem treinar, não reduziu.",
+      "foto": "idosolegpress.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Alongar resolve a dor lombar",
+      "corpo": "Comparando 89 estudos, o alongamento sozinho não foi melhor do que não fazer exercício, nem para a dor, nem para o dia a dia.",
+      "destaque": "Alongar pode fazer parte do treino. Os melhores resultados vieram da musculação, do core e do Pilates.",
+      "foto": "legpress.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "REPOUSO · COCHRANE · 2022",
+          "txt": "Dahm KT et al. CD007612. 10 ensaios."
+        },
+        {
+          "rot": "EXERCÍCIO · COCHRANE · 2021",
+          "txt": "Hayden JA et al. CD009790. 249 ensaios."
+        },
+        {
+          "rot": "MUSCULAÇÃO, CORE E ALONGAMENTO · 2020",
+          "txt": "Owen PJ et al. Br J Sports Med. Certeza baixa."
+        },
+        {
+          "rot": "PREVENÇÃO E CINTA · 2016",
+          "txt": "Steffens D et al. JAMA Intern Med. 21 ensaios."
+        },
+        {
+          "rot": "OMS · 2023",
+          "txt": "Diretriz para dor lombar crônica primária em adultos."
+        }
+      ],
+      "aviso": "Conteúdo educativo. Dor com febre, perda de força nas pernas, alteração para urinar ou evacuar, ou após trauma: avaliação médica antes de treinar."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: treino de força para voltar a se mexer sem medo da coluna, com a carga certa para você.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
