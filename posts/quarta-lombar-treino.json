@@ -1,0 +1,98 @@
+{
+  "slug": "023-treino-para-dor-lombar",
+  "cor": "vinho",
+  "legenda": "TREINO PARA DOR LOMBAR\n\nNa segunda: o exame não é a sentença e o exercício é parte do tratamento. Hoje, o treino: quais exercícios, como a carga entra e como evitar a próxima crise.\n\nOS EXERCÍCIOS MAIS ESTUDADOS\nOs três métodos que mais aparecem nos estudos, e os exercícios que eles usam:\n- Core: prancha, prancha lateral, ponte de glúteo e perdigueiro (quatro apoios, braço e perna opostos).\n- Musculação: levantamento terra, agachamento, remada e extensão lombar no banco.\n- Pilates: no solo ou nos aparelhos.\nNão existe exercício mágico; existe o exercício certo para você.\n\nOS MÚSCULOS QUE SUSTENTAM A LOMBAR\n- Lombar (eretores e multífidos): extensão lombar e levantamento terra.\n- Abdominais e oblíquos: prancha e prancha lateral.\n- Glúteos: ponte e agachamento.\nEm 89 estudos, musculação e core foram os que mais melhoraram o dia a dia de quem tem dor lombar.\n\nCOMO A CARGA ENTRA\n1. Começa pelo core: prancha, ponte e perdigueiro, sem dor durante o movimento.\n2. Depois entram remada, agachamento e levantamento terra, leves e com técnica.\n3. A carga sobe quando o movimento sai firme e a dor não piora no dia seguinte.\nÉ O BÁSICO BEM FEITO.\n\nTREINAR AJUDA A EVITAR CRISES\nEm 21 estudos com mais de 30 mil pessoas, quem fez exercício teve 35% menos chance de ter uma crise de dor lombar do que quem não fez.\n\nNÃO PARE QUANDO MELHORAR\nDepois de sair de uma crise, cerca de 1 em cada 3 pessoas tem outra dentro de um ano. Mantenha a musculação pelo menos 2 vezes por semana, mesmo sem dor.\n\nNa sexta tem mito ou verdade: repouso, cinta, alongamento e o que mais se fala sobre dor nas costas.\n\nImportante: dor com febre, perda de força ou formigamento que piora nas pernas, alteração para urinar ou evacuar, ou depois de uma queda ou pancada, precisa de avaliação médica antes de treinar.\n\nQuer treinar com dor nas costas do jeito certo? A consultoria on-line monta o seu treino de força, com a carga subindo no ritmo que o seu corpo responde. Link na bio.\n\n#musculacao #dorlombar #dornascostas #treinodeforca #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "23",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 23",
+      "titulo": "Treino para\n[dor lombar]",
+      "sub": "Prancha, ponte, levantamento terra, Pilates: os exercícios mais estudados, como a carga entra e como o treino evita a próxima crise.",
+      "foto": "professor.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Os exercícios [mais estudados]",
+      "corpo": "Os três métodos que mais aparecem nos estudos e os exercícios que eles usam:",
+      "lista": [
+        "Core: prancha, prancha lateral, ponte de glúteo e perdigueiro",
+        "Musculação: levantamento terra, agachamento, remada e extensão lombar no banco",
+        "Pilates: no solo ou nos aparelhos"
+      ],
+      "destaque": "Não existe exercício mágico; existe o exercício certo para você.",
+      "foto": "avanco.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "OS MÚSCULOS QUE SUSTENTAM A LOMBAR",
+      "grafico": "musculos",
+      "legenda": "Em 89 estudos, musculação e core foram os que mais melhoraram o dia a dia de quem tem dor lombar.",
+      "nota": "Owen PJ et al. Br J Sports Med, 2020;54(21):1279-1287. 89 estudos, 5.578 pessoas."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Como a [carga] entra",
+      "lista": [
+        "Começa pelo core: prancha, ponte e perdigueiro, sem dor durante o movimento",
+        "Depois entram remada, agachamento e levantamento terra, leves e com técnica",
+        "A carga sobe quando o movimento sai firme e a dor não piora no dia seguinte"
+      ],
+      "destaque": "É O BÁSICO BEM FEITO.",
+      "foto": "agachamento.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "TREINAR AJUDA A EVITAR CRISES",
+      "grafico": "prevencao",
+      "legenda": "Quem fez exercício teve 35% menos chance de ter uma crise de dor lombar do que quem não fez.",
+      "nota": "Steffens D et al. JAMA Intern Med, 2016;176(2):199-208."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Por que [não parar] quando melhora",
+      "corpo": "Depois de sair de uma crise, cerca de 1 em cada 3 pessoas tem outra dentro de um ano.",
+      "destaque": "Mantenha a musculação pelo menos 2 vezes por semana, mesmo sem dor. É ela que ajuda a segurar a próxima.",
+      "foto": "idosaremada.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "EXERCÍCIO · COCHRANE · 2021",
+          "txt": "Hayden JA et al. CD009790. 249 ensaios."
+        },
+        {
+          "rot": "MUSCULAÇÃO E CORE · 2020",
+          "txt": "Owen PJ et al. Br J Sports Med. Certeza baixa."
+        },
+        {
+          "rot": "PREVENÇÃO · 2016",
+          "txt": "Steffens D et al. JAMA Intern Med. 21 ensaios."
+        },
+        {
+          "rot": "NOVA CRISE · 2017",
+          "txt": "da Silva T et al. JOSPT, 2017;47(5):305-313."
+        },
+        {
+          "rot": "2 VEZES POR SEMANA · OMS · 2020",
+          "txt": "Bull FC et al. Br J Sports Med, 2020;54(24):1451-1462."
+        }
+      ],
+      "aviso": "Conteúdo educativo. Dor com febre, perda de força nas pernas, alteração para urinar ou evacuar, ou após trauma: avaliação médica antes de treinar."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: o treino certo para a sua coluna, ajustado à sua dor e à sua rotina, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
