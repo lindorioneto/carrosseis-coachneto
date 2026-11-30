@@ -1,0 +1,89 @@
+{
+  "slug": "022-dor-lombar-alem-do-exame",
+  "cor": "vinho",
+  "legenda": "DOR LOMBAR: ALÉM DO EXAME\n\nSemana nova, assunto novo: dor lombar, a dor nas costas que trava o dia a dia de muita gente. E começo pelo que quase ninguém conta sobre o exame.\n\nA DOR QUE MAIS INCAPACITA\nEm 2020, 619 milhões de pessoas no mundo tinham dor lombar, cerca de 1 em cada 13. É a principal causa de anos vividos com incapacidade no planeta. No Brasil, 21,6% dos adultos relatam problema crônico de coluna, cerca de 34 milhões de pessoas.\n\nQUEM NÃO SENTE DOR TAMBÉM TEM DESGASTE\nUma revisão com mais de 3 mil pessoas sem nenhuma dor nas costas olhou os exames delas. Aos 20 anos, quase 4 em cada 10 já tinham desgaste no disco. Aos 80, quase todas: 96%.\n\nO EXAME NÃO É A SENTENÇA\nDesgaste no disco é comum com a idade, com ou sem dor. Por isso a imagem sozinha não explica a dor, e não é motivo, sozinha, para parar de se mexer.\n\nO QUE O EXERCÍCIO FAZ\nA maior revisão sobre o tema reuniu 249 ensaios com mais de 24 mil pessoas: o exercício reduziu a dor lombar crônica em cerca de 15 pontos numa escala de 0 a 100, comparado a nenhum tratamento, cuidado usual ou placebo.\n\nA OMS COLOCA O EXERCÍCIO NO TRATAMENTO\nNa diretriz de 2023 para dor lombar crônica, a OMS recomenda programas de exercício, junto com educação sobre a dor.\n\nNa quarta eu mostro o treino: os exercícios que mais aparecem nos estudos e como ele ajuda a evitar a próxima crise.\n\nImportante: dor com febre, perda de força ou formigamento que piora nas pernas, alteração para urinar ou evacuar, ou depois de uma queda ou pancada, precisa de avaliação médica antes de treinar.\n\nTem dor nas costas? A consultoria on-line monta o treino de força para a sua coluna, com a carga subindo no ritmo que o seu corpo responde. Link na bio.\n\n#musculacao #dorlombar #dornascostas #coluna #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "22",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 22",
+      "titulo": "Dor lombar\n[além do exame]",
+      "sub": "O desgaste que aparece na ressonância explica menos do que parece. E o tratamento com mais evidência é o exercício.",
+      "foto": "lombardor.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "A dor que [mais incapacita]",
+      "corpo": "Em 2020, 619 milhões de pessoas tinham dor lombar, cerca de 1 em cada 13. É a principal causa de anos vividos com incapacidade no mundo.",
+      "destaque": "No Brasil, 21,6% dos adultos relatam problema crônico de coluna. São cerca de 34 milhões de pessoas.",
+      "foto": "remadat.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "QUEM NÃO SENTE DOR TAMBÉM TEM DESGASTE",
+      "grafico": "disco",
+      "legenda": "Aos 20 anos, quase 4 em cada 10 pessoas sem dor já têm desgaste no disco. Aos 80, quase todas.",
+      "nota": "Brinjikji W et al. AJNR, 2015;36(4):811-816. 33 estudos, 3.110 pessoas sem dor."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "O exame [não é a sentença]",
+      "corpo": "Desgaste no disco é comum com a idade, com ou sem dor. Por isso a imagem sozinha não explica a dor.",
+      "destaque": "Achado no exame não é sinônimo de dor. E não é motivo, sozinho, para parar de se mexer.",
+      "foto": "remadamaq.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "O QUE O EXERCÍCIO FAZ COM A DOR",
+      "grafico": "escaladedor",
+      "legenda": "249 ensaios, mais de 24 mil pessoas: o exercício reduziu a dor lombar crônica em cerca de 15 pontos, contra nenhum tratamento, cuidado usual ou placebo.",
+      "nota": "Hayden JA et al. Exercise therapy for chronic low back pain. Cochrane Database Syst Rev, 2021;9:CD009790."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "A OMS coloca o [exercício no tratamento]",
+      "corpo": "Na diretriz de 2023 para dor lombar crônica, a OMS recomenda programas de exercício, junto com educação sobre a dor.",
+      "destaque": "Exercício não é complemento do tratamento. É parte dele.",
+      "foto": "idosoagachamento.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "CARGA GLOBAL · GBD 2021",
+          "txt": "GBD 2021 Low Back Pain Collaborators. Lancet Rheumatol, 2023;5(6):e316-e329."
+        },
+        {
+          "rot": "BRASIL · PNS 2019",
+          "txt": "IBGE, Pesquisa Nacional de Saúde 2019."
+        },
+        {
+          "rot": "EXAME SEM DOR · 2015",
+          "txt": "Brinjikji W et al. AJNR, 2015;36(4):811-816."
+        },
+        {
+          "rot": "EXERCÍCIO · COCHRANE · 2021",
+          "txt": "Hayden JA et al. CD009790. 249 ensaios. Certeza moderada."
+        },
+        {
+          "rot": "OMS · 2023",
+          "txt": "Diretriz para dor lombar crônica primária em adultos."
+        }
+      ],
+      "aviso": "Conteúdo educativo. Dor com febre, perda de força nas pernas, alteração para urinar ou evacuar, ou após trauma: avaliação médica antes de treinar."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: treino de força montado para a sua coluna, com a carga subindo no ritmo que o seu corpo responde.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
