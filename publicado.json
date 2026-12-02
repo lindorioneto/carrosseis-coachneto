@@ -70,5 +70,13 @@
     "quando": "2026-11-30T14:52:07Z",
     "media_id": "18111009796957849",
     "run": "46443373503"
+  },
+  {
+    "slug": "023-treino-para-dor-lombar",
+    "post": "posts/quarta-lombar-treino.json",
+    "data": "2026-12-02",
+    "quando": "2026-12-02T14:52:24Z",
+    "media_id": "17914474437305206",
+    "run": "46907240850"
   }
 ]
