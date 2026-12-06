@@ -1021,3 +1021,26 @@ def svg_prevencao(w=820, h=400):
 
 
 GRAPHICS["prevencao"] = svg_prevencao
+
+
+def svg_umem4(w=820, h=470):
+    """Gordon 2018 (JAMA Psychiatry, 33 ensaios, 1.877 pessoas): numero
+    necessario para tratar = 4. A cada 4 pessoas que fizeram musculacao,
+    1 teve melhora dos sintomas de depressao que nao teria sem o treino."""
+    out = []
+    for i in range(4):
+        cx = 120 + i * 190
+        cor = C["orange"] if i == 0 else C["line"]
+        out.append(f'<circle cx="{cx}" cy="70" r="40" fill="{cor}"/>')
+        out.append(f'<path d="M{cx-62},250 L{cx-62},170 Q{cx-62},122 {cx-14},122 L{cx+14},122 '
+                   f'Q{cx+62},122 {cx+62},170 L{cx+62},250 Z" fill="{cor}"/>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  {"".join(out)}
+  <text x="40" y="380" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="96">1 em cada 4</text>
+  <text x="40" y="{h-14}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">MELHORARAM POR CAUSA DO TREINO</text>
+</svg>'''
+
+
+GRAPHICS["umem4"] = svg_umem4
