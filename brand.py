@@ -1044,3 +1044,55 @@ def svg_umem4(w=820, h=470):
 
 
 GRAPHICS["umem4"] = svg_umem4
+
+
+def svg_semana3(w=820, h=420):
+    """Gordon 2018: 3 treinos por semana foi a frequencia mais usada nos
+    ensaios de musculacao para depressao. OMS 2020: pelo menos 2."""
+    dias = ["S", "T", "Q", "Q", "S", "S", "D"]
+    treino = {0, 2, 4}
+    out = []
+    for i, d in enumerate(dias):
+        x = 20 + i * 112
+        on = i in treino
+        out.append(f'<rect x="{x}" y="180" width="96" height="120" rx="6" '
+                   f'fill="{C["orange"] if on else C["panel"]}"/>')
+        out.append(f'<text x="{x+48}" y="258" fill="{C["black"] if on else C["dim"]}" font-family="Archivo" '
+                   f'font-weight="800" font-size="44" text-anchor="middle">{d}</text>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="20" y="130" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="120">3x</text>
+  <text x="230" y="92" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="36">por semana</text>
+  <text x="230" y="134" fill="{C['muted']}" font-family="Archivo" font-weight="700"
+        font-size="30">o mais usado nos estudos</text>
+  {"".join(out)}
+  <text x="20" y="{h-14}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">EXEMPLO: SEGUNDA, QUARTA E SEXTA</text>
+</svg>'''
+
+
+GRAPHICS["semana3"] = svg_semana3
+
+
+def svg_dezesseis(w=820, h=380):
+    """Gordon 2018: os programas de musculacao para depressao duraram em
+    media 16 semanas (de 6 a 52)."""
+    out = []
+    for i in range(16):
+        x = 20 + i * 49
+        out.append(f'<rect x="{x}" y="220" width="40" height="64" rx="4" fill="{C["orange"]}"/>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="20" y="150" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="150">16</text>
+  <text x="230" y="98" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">semanas</text>
+  <text x="230" y="146" fill="{C['muted']}" font-family="Archivo" font-weight="700"
+        font-size="32">cerca de 4 meses de treino</text>
+  {"".join(out)}
+  <text x="20" y="{h-14}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">DURAÇÃO MÉDIA DOS PROGRAMAS</text>
+</svg>'''
+
+
+GRAPHICS["dezesseis"] = svg_dezesseis
