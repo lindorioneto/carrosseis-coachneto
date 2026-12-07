@@ -1,0 +1,98 @@
+{
+  "slug": "026-como-treinar-saude-mental",
+  "cor": "azul",
+  "legenda": "SAÚDE MENTAL: COMO A MUSCULAÇÃO PODE AJUDAR\n\nOs slides mostram o caminho. Aqui vão os detalhes que fazem diferença.\n\nQUALQUER TREINO BEM FEITO AJUDA\nNa revisão sobre ansiedade, nenhum detalhe do programa mudou o resultado: frequência, duração da sessão, tempo de programa ou intensidade. O que conta é começar e manter.\n\nFORÇA NÃO É PRÉ-REQUISITO\nNa depressão, a melhora apareceu mesmo em quem ganhou pouca força. Não espere estar em forma para começar: o treino é o que te leva até lá.\n\nAVISE QUEM TE ACOMPANHA\nSe você faz tratamento, conte ao seu psiquiatra ou psicólogo que vai começar a treinar. Alguns remédios mexem com sono, energia e pressão, e o treino pode ser ajustado a isso.\n\nDIAS DIFÍCEIS VÃO EXISTIR\nNum dia sem energia, faça o mínimo: dois ou três exercícios, poucas séries. Manter o hábito vale mais do que um treino perfeito.\n\nNa sexta tem mito ou verdade sobre musculação, ansiedade e depressão.\n\nSe você pensa em se machucar, ligue 188 (CVV). Gratuito, 24 horas.\n\nQuer um treino montado para você, no seu ritmo? A consultoria on-line faz isso, com acompanhamento de perto. Link na bio.\n\n#musculacao #saudemental #ansiedade #depressao #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "26",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 26",
+      "titulo": "[Saúde mental]\nComo a musculação pode ajudar",
+      "sub": "Exercícios, frequência, intensidade e duração: o que os estudos usaram.",
+      "foto": "rosca.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Os [exercícios]",
+      "corpo": "A OMS recomenda musculação para os grandes grupos musculares do corpo todo:",
+      "lista": [
+        "Pernas: agachamento, leg press e avanço",
+        "Costas: remada e puxada",
+        "Peito e ombros: supino e desenvolvimento"
+      ],
+      "destaque": "Nada de exercício complicado. É O BÁSICO BEM FEITO.",
+      "foto": "idosodesenvolvimento.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "QUANTAS VEZES POR SEMANA",
+      "grafico": "semana3",
+      "legenda": "3 vezes foi o mais comum nos estudos. A OMS pede pelo menos 2 vezes por semana.",
+      "nota": "Gordon BR et al. JAMA Psychiatry, 2018. Bull FC et al. Br J Sports Med, 2020."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "A [intensidade]",
+      "corpo": "Na maior comparação já feita, quanto mais intenso o treino, maior o efeito sobre a depressão.",
+      "lista": [
+        "Termine a série sentindo que faltariam 2 ou 3 repetições",
+        "Quando ficar fácil, aumente a carga"
+      ],
+      "destaque": "Intensidade se constrói: comece leve e suba aos poucos.",
+      "foto": "idosaavanco.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "POR QUANTO TEMPO",
+      "grafico": "dezesseis",
+      "legenda": "Os programas dos estudos duraram em média 16 semanas de treino regular.",
+      "nota": "Gordon BR et al. JAMA Psychiatry, 2018;75(6):566-576. Variaram de 6 a 52 semanas."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Para [não desistir]",
+      "lista": [
+        "Horário fixo, como compromisso",
+        "Treinos de 30 a 40 minutos",
+        "Alguém acompanhando de perto"
+      ],
+      "destaque": "Num dia difícil, um treino curto ainda conta.",
+      "foto": "atleta.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [essas orientações]",
+      "refs": [
+        {
+          "rot": "DEPRESSÃO · 2018",
+          "txt": "Gordon BR et al. JAMA Psychiatry. 33 ensaios."
+        },
+        {
+          "rot": "ANSIEDADE · 2017",
+          "txt": "Gordon BR et al. Sports Med, 2017;47(12):2521-2532."
+        },
+        {
+          "rot": "INTENSIDADE · 2024",
+          "txt": "Noetel M et al. BMJ, 2024;384:e075847. Certeza baixa."
+        },
+        {
+          "rot": "2 VEZES POR SEMANA · OMS · 2020",
+          "txt": "Bull FC et al. Br J Sports Med, 2020;54(24):1451-1462."
+        }
+      ],
+      "aviso": "Conteúdo educativo. A musculação complementa, não substitui, o acompanhamento com psicólogo e psiquiatra. Pensamentos de se machucar: ligue 188 (CVV), 24 horas."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: o treino certo para o seu corpo e a sua cabeça, ajustado à sua rotina, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
