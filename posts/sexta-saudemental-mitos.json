@@ -1,0 +1,90 @@
+{
+  "slug": "027-mitos-e-verdades-saude-mental",
+  "cor": "azul",
+  "legenda": "SAÚDE MENTAL E MUSCULAÇÃO: 5 MITOS E VERDADES\n\nFechando a semana. Os vereditos estão nos slides; aqui vai o que fazer com eles.\n\nQUANDO PROCURAR AJUDA\nTristeza, desânimo ou ansiedade que duram mais de duas semanas e atrapalham o trabalho, o sono ou as relações merecem avaliação. Pelo SUS, a porta de entrada é a unidade básica de saúde.\n\nO TREINO NÃO COMPETE COM O TRATAMENTO\nRemédio e terapia cuidam de uma parte. O treino cuida de outra: rotina, sono, energia e a sensação de dar conta de algo. Juntos, rendem mais.\n\nO QUE MAIS ATRAPALHA É ESPERAR\nMuita gente espera ter vontade para começar. Com ansiedade ou depressão, a vontade costuma vir depois do primeiro passo, não antes.\n\nQual desses mitos você já ouviu? Conta aqui nos comentários.\n\nSe você pensa em se machucar, ligue 188 (CVV). Gratuito, 24 horas.\n\nQuer dar o primeiro passo com alguém do seu lado? A consultoria on-line monta o seu treino de força, no seu ritmo, com acompanhamento de perto. Link na bio.\n\n#musculacao #saudemental #ansiedade #depressao #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "27",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 27",
+      "titulo": "[Mito ou verdade?]\nMusculação x saúde mental",
+      "sub": "Cinco frases sobre musculação, ansiedade e depressão, e o que os estudos mostram.",
+      "foto": "barraacima.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Musculação substitui o tratamento",
+      "corpo": "Musculação não substitui psicólogo, psiquiatra nem remédio. Nos estudos, exercício somado ao antidepressivo teve efeito maior que o remédio sozinho.",
+      "destaque": "Ela soma ao tratamento. Não ocupa o lugar dele.",
+      "foto": "remadahalter.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "VERDADE",
+      "fala": "Quem não tem diagnóstico também se beneficia",
+      "corpo": "Em 16 estudos sobre ansiedade, a musculação reduziu os sintomas, e o efeito foi ainda maior em pessoas saudáveis.",
+      "destaque": "Treinar também é cuidar da cabeça antes do problema aparecer.",
+      "foto": "idosoagachamento.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Só o aeróbio faz bem para a cabeça",
+      "corpo": "Na maior comparação já feita, com 218 estudos, a musculação ficou entre as 3 modalidades que mais reduziram a depressão.",
+      "destaque": "Treinar força também cuida da cabeça.",
+      "foto": "agachamento.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "VERDADE",
+      "fala": "Treinar pouco já ajuda",
+      "corpo": "Em 33 estudos sobre depressão, a quantidade total de treino não mudou o resultado de forma importante. Quem treinou menos também melhorou.",
+      "destaque": "Duas vezes por semana já é um bom começo.",
+      "foto": "idosadegrau.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "É melhor esperar melhorar para começar a treinar",
+      "corpo": "Na maior comparação já feita, todos os participantes tinham depressão. Treinando, eles melhoraram.",
+      "destaque": "Não espere a vontade chegar. Ela costuma vir depois do primeiro treino.",
+      "foto": "avanco.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "DEPRESSÃO · 2018",
+          "txt": "Gordon BR et al. JAMA Psychiatry, 2018;75(6):566-576."
+        },
+        {
+          "rot": "ANSIEDADE · 2017",
+          "txt": "Gordon BR et al. Sports Med, 2017;47(12):2521-2532."
+        },
+        {
+          "rot": "COMPARAÇÃO · 2024",
+          "txt": "Noetel M et al. BMJ, 2024;384:e075847. Certeza baixa."
+        },
+        {
+          "rot": "2 VEZES POR SEMANA · OMS · 2020",
+          "txt": "Bull FC et al. Br J Sports Med, 2020;54(24):1451-1462."
+        }
+      ],
+      "aviso": "Conteúdo educativo. A musculação complementa, não substitui, o acompanhamento com psicólogo e psiquiatra. Pensamentos de se machucar: ligue 188 (CVV), 24 horas."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: o primeiro passo com alguém do seu lado. Treino de força no seu ritmo, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
