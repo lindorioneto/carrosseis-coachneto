@@ -1,0 +1,94 @@
+{
+  "slug": "025-musculacao-ansiedade-depressao",
+  "cor": "azul",
+  "legenda": "ANSIEDADE E DEPRESSÃO: O QUE A MUSCULAÇÃO FAZ\n\nOs números estão nos slides. Aqui vai o que eles não contam.\n\nNÃO PRECISA VIRAR ATLETA\nNa depressão, a melhora não dependeu do quanto a pessoa ganhou de força. O que pesou foi treinar com regularidade.\n\nNÃO PRECISA DE MUITO TEMPO\nOs programas duraram em média 16 semanas, quase sempre com 3 treinos por semana. E quem treinou menos também melhorou.\n\nQUEM NÃO TEM DIAGNÓSTICO TAMBÉM GANHA\nNa ansiedade, o efeito foi ainda maior em pessoas saudáveis. A musculação ajuda a cuidar da cabeça antes de o problema crescer.\n\nO ESFORÇO CONTA\nO efeito do exercício cresceu junto com a intensidade. Treinar com esforço de verdade, dentro do que você aguenta, rende mais.\n\nO PRIMEIRO PASSO É O MAIS DIFÍCIL\nAnsiedade e depressão tiram energia e vontade. Comece pequeno: um treino curto já é vitória. Com acompanhamento, fica mais fácil não desistir.\n\nNa quarta: exercícios, frequência e intensidade.\n\nSe você pensa em se machucar, ligue 188 (CVV). Gratuito, 24 horas.\n\nQuer cuidar do corpo e da cabeça? A consultoria on-line monta o seu treino de força, no seu ritmo, com acompanhamento de perto. Link na bio.\n\n#musculacao #saudemental #ansiedade #depressao #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "25",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 25",
+      "titulo": "[Ansiedade e depressão]",
+      "sub": "O que a musculação pode fazer por sua saúde mental. O que os estudos mostram?",
+      "foto": "psiquiatria.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "As mais [comuns] do mundo",
+      "corpo": "Mais de 1 bilhão de pessoas vivem com algum transtorno mental. Ansiedade e depressão são os mais comuns, em homens e mulheres.",
+      "destaque": "No Brasil, 1 em cada 10 adultos já recebeu diagnóstico de depressão.",
+      "foto": "psicologa.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "MUSCULAÇÃO E DEPRESSÃO",
+      "grafico": "umem4",
+      "legenda": "33 estudos, quase 1.900 pessoas: a cada 4 que fizeram musculação, 1 teve melhora dos sintomas que não teria sem o treino.",
+      "nota": "Gordon BR et al. JAMA Psychiatry, 2018;75(6):566-576."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Vale também para a [ansiedade]",
+      "corpo": "Em 16 estudos com 922 pessoas, a musculação reduziu os sintomas de ansiedade.",
+      "destaque": "Funcionou em quem era saudável e em quem tinha alguma doença.",
+      "foto": "legpress.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Entre as que [mais funcionam]",
+      "corpo": "Na maior comparação já feita, 218 estudos e mais de 14 mil pessoas, as 3 modalidades de treino que mais reduziram a depressão:",
+      "lista": [
+        "Caminhada ou corrida",
+        "Yoga",
+        "Musculação"
+      ],
+      "destaque": "E a musculação foi uma das modalidades que as pessoas mais mantiveram.",
+      "foto": "supino.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Soma ao [tratamento]",
+      "corpo": "Musculação não substitui psicólogo, psiquiatra nem remédio. Ela entra para potencializar os resultados do tratamento.",
+      "destaque": "Nos estudos, exercício somado ao antidepressivo teve efeito maior que o remédio sozinho.",
+      "foto": "professor.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "SAÚDE MENTAL NO MUNDO · OMS · 2025",
+          "txt": "Mais de 1 bilhão de pessoas com transtornos mentais."
+        },
+        {
+          "rot": "BRASIL · PNS 2019",
+          "txt": "Brito VCA et al. Epidemiol Serv Saúde, 2022. 10,2% dos adultos."
+        },
+        {
+          "rot": "DEPRESSÃO · 2018",
+          "txt": "Gordon BR et al. JAMA Psychiatry. 33 ensaios."
+        },
+        {
+          "rot": "ANSIEDADE · 2017",
+          "txt": "Gordon BR et al. Sports Med, 2017;47(12):2521-2532."
+        },
+        {
+          "rot": "COMPARAÇÃO · 2024",
+          "txt": "Noetel M et al. BMJ, 2024;384:e075847. Certeza baixa."
+        }
+      ],
+      "aviso": "Conteúdo educativo. A musculação complementa, não substitui, o acompanhamento com psicólogo e psiquiatra. Pensamentos de se machucar: ligue 188 (CVV), 24 horas."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: treino de força para cuidar do corpo e da cabeça, no seu ritmo, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
