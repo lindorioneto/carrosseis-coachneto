@@ -102,5 +102,13 @@
     "quando": "2026-12-09T14:52:41Z",
     "media_id": "18122905274092489",
     "run": "48328709429"
+  },
+  {
+    "slug": "027-mitos-e-verdades-saude-mental",
+    "post": "posts/sexta-saudemental-mitos.json",
+    "data": "2026-12-11",
+    "quando": "2026-12-11T14:52:31Z",
+    "media_id": "17976029742189436",
+    "run": "48806659301"
   }
 ]
