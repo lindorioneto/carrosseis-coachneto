@@ -1,0 +1,89 @@
+{
+  "slug": "028-obesidade-alem-da-balanca",
+  "cor": "roxo",
+  "legenda": "OBESIDADE ALÉM DA BALANÇA\n\nSemana nova, assunto novo: obesidade. Os números estão nos slides. Aqui vai o que eles não contam.\n\nOBESIDADE É DOENÇA, NÃO FALTA DE FORÇA DE VONTADE\nA OMS trata a obesidade como doença crônica, com causas que vão da genética ao sono, ao estresse e ao ambiente. Culpa não emagrece ninguém. Plano, acompanhamento e constância, sim.\n\nO MÚSCULO PROTEGE O RESULTADO\nQuem perde muito músculo na dieta fica mais fraco e gasta menos energia no dia a dia. Isso pode facilitar recuperar o peso depois. Manter o músculo é proteger o que você conquistou.\n\nO MELHOR RESULTADO VEIO DA COMBINAÇÃO\nNo estudo com idosos com obesidade, o grupo que somou musculação e aeróbio à dieta foi o que mais melhorou nos testes físicos: 21%. Na quarta eu mostro como montar esse treino.\n\nCOMO ACOMPANHAR O PROGRESSO\nAlém do peso: medida da cintura, roupas, fotos e a carga que você levanta. Quando a balança trava, esses sinais mostram se a gordura está indo embora.\n\nQuer perder gordura sem perder força? A consultoria on-line monta o seu treino de força, no seu ritmo, com acompanhamento de perto. Link na bio.\n\n#musculacao #obesidade #emagrecimento #saude #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "28",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 28",
+      "titulo": "[Obesidade]\nalém da balança",
+      "sub": "Perder peso não é o mesmo que perder gordura. E a musculação faz a diferença.",
+      "foto": "obesidade.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "1 em cada [4 adultos]",
+      "corpo": "Nas capitais brasileiras, 25,7% dos adultos têm obesidade. Em 2006, eram 11,8%.",
+      "destaque": "No mundo, a obesidade entre adultos mais que dobrou desde 1990.",
+      "foto": "remadat.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "PERDER PESO NÃO É SÓ PERDER GORDURA",
+      "grafico": "semperda",
+      "legenda": "Em 6 estudos com idosos com obesidade, somar musculação à dieta evitou 93% da perda de músculo.",
+      "nota": "Sardeli AV et al. Nutrients, 2018;10(4):423."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Por que o [músculo] importa",
+      "corpo": "É o músculo que sustenta você para subir escada, carregar peso e levantar da cadeira. Emagrecer perdendo músculo deixa o corpo mais fraco.",
+      "destaque": "O objetivo não é só pesar menos. É ter menos gordura e mais força.",
+      "foto": "supino.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "MESMO PESO PERDIDO, MENOS MÚSCULO PERDIDO",
+      "grafico": "massamagra",
+      "legenda": "Em 6 meses, todos perderam 9% do peso. Quem fez só aeróbio perdeu 5% do músculo. Com musculação, só 2%.",
+      "nota": "Villareal DT et al. N Engl J Med, 2017;376(20):1943-1955."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "A balança [engana]",
+      "corpo": "Em 114 estudos com mais de 4 mil pessoas, a musculação sozinha reduziu gordura e aumentou músculo, quase sem mudar o peso.",
+      "destaque": "Meça também a cintura e a força, não só o peso.",
+      "foto": "obesidadefim.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "MUNDO · OMS · 2026",
+          "txt": "Obesidade e sobrepeso, nota descritiva."
+        },
+        {
+          "rot": "BRASIL · VIGITEL 2024",
+          "txt": "Ministério da Saúde. 25,7% dos adultos nas capitais."
+        },
+        {
+          "rot": "DIETA + MUSCULAÇÃO · 2018",
+          "txt": "Sardeli AV et al. Nutrients. 6 ensaios."
+        },
+        {
+          "rot": "AERÓBIO × MUSCULAÇÃO · 2017",
+          "txt": "Villareal DT et al. N Engl J Med. 160 pessoas."
+        },
+        {
+          "rot": "MUSCULAÇÃO · 2022",
+          "txt": "Lopez P et al. Obes Rev, 2022;23(5):e13428."
+        }
+      ],
+      "aviso": "Conteúdo educativo. Obesidade é doença crônica: o tratamento envolve médico, nutricionista e acompanhamento individual."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: treino de força para perder gordura sem perder músculo, no seu ritmo, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
