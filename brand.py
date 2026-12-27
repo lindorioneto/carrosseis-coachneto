@@ -1096,3 +1096,84 @@ def svg_dezesseis(w=820, h=380):
 
 
 GRAPHICS["dezesseis"] = svg_dezesseis
+
+
+def svg_semperda(w=820, h=400):
+    """Sardeli 2018 (Nutrients, 6 ensaios): somar musculacao a dieta evitou
+    93% da perda de massa magra causada pela dieta em idosos com obesidade."""
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="40" y="190" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="190">93%</text>
+  <text x="40" y="268" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">menos perda de músculo</text>
+  <text x="40" y="318" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">quando a dieta vem com musculação</text>
+  <text x="40" y="{h-10}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">DIETA + MUSCULAÇÃO × SÓ DIETA</text>
+</svg>'''
+
+
+GRAPHICS["semperda"] = svg_semperda
+
+
+def svg_massamagra(w=820, h=500):
+    """Villareal 2017 (NEJM): todos perderam 9% do peso em 6 meses.
+    Massa magra perdida: aerobio 5%, musculacao 2%."""
+    base, esc, bw = 380, 52, 230
+    barras = [("AERÓBIO", 5, 140, False), ("MUSCULAÇÃO", 2, 450, True)]
+    out = []
+    for rot, v, x, destaque in barras:
+        alt = v * esc
+        cor = C["orange"] if destaque else C["ember"]
+        cv = C["white"] if destaque else C["muted"]
+        out.append(f'<rect x="{x}" y="{base-alt:.0f}" width="{bw}" height="{alt:.0f}" fill="{cor}"/>')
+        out.append(f'<text x="{x+bw/2}" y="{base-alt-22:.0f}" fill="{cv}" font-family="Archivo" '
+                   f'font-weight="800" font-size="64" text-anchor="middle">−{v}%</text>')
+        out.append(f'<text x="{x+bw/2}" y="{base+46}" fill="{cv}" font-family="Mono" '
+                   f'font-size="26" letter-spacing="2" text-anchor="middle">{rot}</text>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <line x1="100" y1="{base}" x2="{w-100}" y2="{base}" stroke="{C['line']}" stroke-width="2"/>
+  {"".join(out)}
+  <text x="{w/2}" y="{h-8}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2" text-anchor="middle">PERDA DE MÚSCULO EM 6 MESES</text>
+</svg>'''
+
+
+GRAPHICS["massamagra"] = svg_massamagra
+
+
+def svg_vinteum(w=820, h=400):
+    """Villareal 2017 (NEJM): o teste de desempenho fisico (tarefas do dia a
+    dia: levantar da cadeira, subir escada, caminhar, equilibrio) melhorou
+    21% com musculacao + aerobio, contra 14% com cada um sozinho."""
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="40" y="190" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="190">+21%</text>
+  <text x="40" y="268" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">de melhora nas tarefas</text>
+  <text x="40" y="318" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">do dia a dia</text>
+  <text x="40" y="{h-10}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">LEVANTAR DA CADEIRA · SUBIR ESCADA · CAMINHAR</text>
+</svg>'''
+
+
+GRAPHICS["vinteum"] = svg_vinteum
+
+
+def svg_cincokg(w=820, h=400):
+    """Lopez 2022 (Obes Rev, 114 ensaios): musculacao somada a dieta reduziu
+    em media 5,3 kg de gordura, com a massa magra mantida."""
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  <text x="40" y="190" fill="{C['orange']}" font-family="Archivo" font-weight="800"
+        font-size="190">−5,3 kg</text>
+  <text x="40" y="268" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">de gordura, em média</text>
+  <text x="40" y="318" fill="{C['white']}" font-family="Archivo" font-weight="700"
+        font-size="40">sem perder músculo</text>
+  <text x="40" y="{h-10}" fill="{C['dim']}" font-family="Mono" font-size="21"
+        letter-spacing="2">114 ESTUDOS · MAIS DE 4 MIL PESSOAS</text>
+</svg>'''
+
+
+GRAPHICS["cincokg"] = svg_cincokg
