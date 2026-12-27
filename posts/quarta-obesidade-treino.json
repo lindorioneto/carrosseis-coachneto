@@ -1,0 +1,91 @@
+{
+  "slug": "029-obesidade-como-treinar",
+  "cor": "roxo",
+  "legenda": "OBESIDADE: COMO TREINAR\n\nOs números estão nos slides. Aqui vai o que eles não contam.\n\nQUEM EMAGRECE É A DIETA, QUEM MOLDA É O TREINO\nNum estudo de 8 meses, o aeróbio sozinho reduziu mais o peso, a musculação sozinha aumentou o músculo, e a combinação foi a que mais tirou gordura mantendo o músculo. Por isso o plano junta as duas coisas, sempre com a alimentação ajustada.\n\nPOR QUE MULTIARTICULARES\nRemada, puxada, supino, leg press e agachamento trabalham vários músculos ao mesmo tempo. Mais músculo trabalhando é mais resultado por treino.\n\nDOR NO JOELHO OU NAS COSTAS NÃO É MOTIVO PARA PARAR\nÉ motivo para ajustar: trocar o exercício, reduzir a amplitude ou a carga. Dor forte ou que piora deve ser avaliada pelo médico.\n\nOS 250 MINUTOS NÃO PRECISAM SER DE UMA VEZ\nSomam tudo: treino, caminhada, bicicleta no fim de semana. E há indícios de que manter esse volume ajuda a não recuperar o peso depois.\n\nNa sexta, 01/01, tem mito ou verdade sobre musculação e obesidade.\n\nQuer um plano que junte tudo isso? A consultoria on-line monta o seu treino de força, no seu ritmo, com acompanhamento de perto. Link na bio.\n\n#musculacao #obesidade #emagrecimento #saude #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "29",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 29",
+      "titulo": "[Obesidade]\nComo treinar",
+      "sub": "Musculação e aeróbio: o que os estudos mostram.",
+      "foto": "obesidadelado.png"
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Os [exercícios]",
+      "lista": [
+        "Musculação: remadas, puxadas, supinos, leg press e agachamento. Os multiarticulares são a melhor escolha.",
+        "Aeróbio: no início, exercícios de menor impacto nas articulações, como bike e elíptico."
+      ],
+      "foto": "legpress.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "A COMBINAÇÃO VENCE",
+      "grafico": "vinteum",
+      "legenda": "Idosos com obesidade que fizeram dieta, musculação e aeróbio juntos por 6 meses. Quem fez só um dos dois melhorou 14%.",
+      "nota": "Villareal DT et al. N Engl J Med, 2017;376(20):1943-1955. Teste de desempenho físico."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "Quanto [por semana]",
+      "lista": [
+        "Musculação: 2 a 3 vezes por semana",
+        "Aeróbio: mais de 150 minutos por semana",
+        "Para emagrecer adequadamente: 250 minutos de atividade ou mais"
+      ],
+      "destaque": "Comece com menos e aumente aos poucos.",
+      "foto": "barrafrente.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "MUSCULAÇÃO + DIETA",
+      "grafico": "cincokg",
+      "legenda": "Com musculação, o peso perdido na dieta sai da gordura, e não do músculo.",
+      "nota": "Lopez P et al. Obes Rev, 2022;23(5):e13428."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "A [força] é tão importante quanto perder gordura",
+      "corpo": "No estudo com idosos com obesidade, a força subiu 19% com musculação e só 4% com aeróbio.",
+      "destaque": "Mais força é mais autonomia: levantar, carregar, subir escada.",
+      "foto": "remadahalter.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [essas orientações]",
+      "refs": [
+        {
+          "rot": "AERÓBIO × MUSCULAÇÃO · 2017",
+          "txt": "Villareal DT et al. N Engl J Med. 160 pessoas."
+        },
+        {
+          "rot": "MINUTOS POR SEMANA · ACSM · 2009",
+          "txt": "Donnelly JE et al. Med Sci Sports Exerc, 41(2):459-471."
+        },
+        {
+          "rot": "2 VEZES POR SEMANA · OMS · 2020",
+          "txt": "Bull FC et al. Br J Sports Med, 2020;54(24):1451-1462."
+        },
+        {
+          "rot": "MUSCULAÇÃO + DIETA · 2022",
+          "txt": "Lopez P et al. Obes Rev. 114 ensaios."
+        }
+      ],
+      "aviso": "Conteúdo educativo. Obesidade é doença crônica: o tratamento envolve médico, nutricionista e acompanhamento individual."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: musculação e aeróbio na medida certa para você, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
