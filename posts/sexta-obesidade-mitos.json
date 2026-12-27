@@ -1,0 +1,86 @@
+{
+  "slug": "030-mitos-e-verdades-obesidade",
+  "cor": "roxo",
+  "legenda": "MITO OU VERDADE: OBESIDADE E MUSCULAÇÃO\n\nFeliz 2027! Os vereditos estão nos slides. Aqui vai como transformar isso em plano para o ano novo.\n\nPROMESSA BOA É PROMESSA PEQUENA\nEm vez de \"vou treinar todo dia\", comece com 2 treinos por semana em dias fixos. Quando virar rotina, aumente. Constância ganha de intensidade nas primeiras semanas.\n\nESCOLHA O QUE VAI MEDIR\nCintura, fotos, roupas e a carga dos exercícios. Anote no primeiro dia e compare a cada 4 semanas. É isso que mostra o progresso quando a balança engana.\n\nA DIETA NÃO PRECISA SER RADICAL\nCortes muito grandes aceleram a perda de músculo e são difíceis de manter. Ajuste com um nutricionista e deixe a musculação proteger o músculo.\n\nNÃO COMECE SOZINHO\nObesidade é doença crônica. Médico, nutricionista e um treino montado para você tornam o caminho mais seguro e mais fácil de manter.\n\nQual desses mitos você já ouviu? Conta aqui nos comentários.\n\nQuer começar 2027 com um plano de verdade? A consultoria on-line monta o seu treino de força, no seu ritmo, com acompanhamento de perto. Link na bio.\n\n#musculacao #obesidade #emagrecimento #saude #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "30",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "GRUPOS ESPECIAIS · 30",
+      "titulo": "[Mito ou verdade?]\nObesidade e musculação",
+      "sub": "Cinco frases que travam quem quer emagrecer, e o que os estudos mostram.",
+      "foto": "professor.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Musculação não emagrece",
+      "corpo": "Em 114 estudos, a musculação sozinha tirou em média 1 kg de gordura e aumentou o músculo. Por isso o peso quase não mudou.",
+      "destaque": "A balança fica parada, mas o corpo está trocando gordura por músculo.",
+      "foto": "agachamento.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "VERDADE",
+      "fala": "Dá para começar a musculação antes de emagrecer",
+      "corpo": "Os estudos foram feitos justamente com pessoas com sobrepeso e obesidade, de crianças a idosos.",
+      "destaque": "Não precisa perder peso primeiro para começar a treinar.",
+      "foto": "avanco.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Só a dieta já resolve",
+      "corpo": "Em 6 estudos, quem fez só dieta perdeu músculo junto com a gordura. Quem somou musculação manteve praticamente todo o músculo.",
+      "destaque": "A dieta tira o peso. A musculação garante que ele saia da gordura.",
+      "foto": "idosarosca.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "VERDADE",
+      "fala": "Para não recuperar o peso, é preciso continuar se mexendo",
+      "corpo": "Há indícios de que mais de 250 minutos de atividade por semana ajudam a manter o peso perdido.",
+      "destaque": "Emagrecer é uma fase. Manter é um hábito.",
+      "foto": "barraacima.png"
+    },
+    {
+      "tipo": "mito",
+      "veredito": "MITO",
+      "fala": "Musculação vai me deixar grande",
+      "corpo": "O ganho médio de músculo nos estudos foi de 0,8 kg em programas de alguns meses.",
+      "destaque": "Ganhar músculo é lento. O que muda primeiro é a força e a medida.",
+      "foto": "atleta.png"
+    },
+    {
+      "tipo": "referencia",
+      "titulo": "De onde vêm [esses números]",
+      "refs": [
+        {
+          "rot": "MUSCULAÇÃO · 2022",
+          "txt": "Lopez P et al. Obes Rev, 2022;23(5):e13428. 114 ensaios."
+        },
+        {
+          "rot": "DIETA + MUSCULAÇÃO · 2018",
+          "txt": "Sardeli AV et al. Nutrients, 2018;10(4):423."
+        },
+        {
+          "rot": "MANTER O PESO · ACSM · 2009",
+          "txt": "Donnelly JE et al. Med Sci Sports Exerc, 41(2):459-471."
+        }
+      ],
+      "aviso": "Conteúdo educativo. Obesidade é doença crônica: o tratamento envolve médico, nutricionista e acompanhamento individual."
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Consultoria on-line: comece 2027 com um treino de força montado para você, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
