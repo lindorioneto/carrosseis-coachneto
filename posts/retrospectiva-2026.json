@@ -1,0 +1,45 @@
+{
+  "slug": "retrospectiva-2026",
+  "cor": "laranja",
+  "legenda": "FELIZ 2027!\n\nOs temas estão nos slides. Aqui vai o meu obrigado.\n\nObrigado a cada um que leu, salvou, comentou ou mandou um post para alguém que precisava. É por você que esse conteúdo existe.\n\nE agora eu quero saber:\n1. Qual tema mais te ajudou?\n2. Qual grupo especial você quer ver em 2027?\n\nResponde aqui nos comentários. Os temas mais pedidos entram na programação.\n\nQue 2027 seja o ano em que o treino vira rotina. Link na bio.\n\n#musculacao #feliz2027 #retrospectiva2026 #saude #gruposespeciais",
+  "serie": "GRUPOS ESPECIAIS",
+  "edicao": "2026",
+  "handle": "@coach_neto",
+  "slides": [
+    {
+      "tipo": "capa",
+      "eyebrow": "RETROSPECTIVA 2026",
+      "titulo": "[Feliz 2027]",
+      "sub": "30 carrosséis, 10 grupos especiais e muita ciência. Obrigado por treinar comigo em 2026.",
+      "foto": "netohalter.png"
+    },
+    {
+      "tipo": "dado",
+      "kicker": "OS TEMAS DE 2026",
+      "grafico": "temas2026",
+      "legenda": "Toda semana, um grupo especial e o que os estudos mostram sobre musculação.",
+      "nota": "Mais de 60 estudos e diretrizes citados ao longo do ano."
+    },
+    {
+      "tipo": "conteudo",
+      "titulo": "O que [fica] de 2026",
+      "lista": [
+        "Musculação é tratamento, não só estética",
+        "Nunca é tarde para começar",
+        "Força protege do osso à cabeça"
+      ],
+      "destaque": "No fim, é sempre O BÁSICO BEM FEITO.",
+      "foto": "idosoagachamento.png"
+    },
+    {
+      "tipo": "cta",
+      "metodo": "Método",
+      "titulo": "[Musculação]\nEstratégica",
+      "oferta": "Em 2027 tem mais temas e a consultoria on-line para montar o seu treino de força, com acompanhamento de perto.",
+      "acao": "Link na bio",
+      "handle": "@coach_neto",
+      "foto": "netohalter.png",
+      "foto_clara": true
+    }
+  ]
+}
