@@ -1177,3 +1177,32 @@ def svg_cincokg(w=820, h=400):
 
 
 GRAPHICS["cincokg"] = svg_cincokg
+
+
+def svg_temas2026(w=820, h=640):
+    """Retrospectiva 2026: os 10 grupos especiais do ano, cada um na cor do
+    seu ciclo."""
+    temas = [("01–03", "Hipertensão", "laranja"),
+             ("04–06", "Sarcopenia e canetas", "verde"),
+             ("07–09", "Diabetes tipo 2", "azul"),
+             ("10–12", "Menopausa", "amarelo"),
+             ("13–15", "Artrose", "roxo"),
+             ("16–18", "Quedas em idosos", "laranja"),
+             ("19–21", "Gravidez", "verde"),
+             ("22–24", "Dor lombar", "vinho"),
+             ("25–27", "Ansiedade e depressão", "azul"),
+             ("28–30", "Obesidade", "roxo")]
+    out = []
+    for n, (ed, nome, cor) in enumerate(temas):
+        y = 10 + n * 62
+        out.append(f'<rect x="0" y="{y}" width="10" height="46" fill="{PALETAS[cor]["orange"]}"/>')
+        out.append(f'<text x="34" y="{y+33}" fill="{C["dim"]}" font-family="Mono" '
+                   f'font-size="22" letter-spacing="1">{ed}</text>')
+        out.append(f'<text x="150" y="{y+34}" fill="{C["white"]}" font-family="Archivo" '
+                   f'font-weight="700" font-size="32">{nome}</text>')
+    return f'''<svg viewBox="0 0 {w} {h}" width="100%">
+  {"".join(out)}
+</svg>'''
+
+
+GRAPHICS["temas2026"] = svg_temas2026
