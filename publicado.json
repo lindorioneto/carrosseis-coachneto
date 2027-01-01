@@ -134,5 +134,13 @@
     "quando": "2026-12-31T18:46:36Z",
     "media_id": "18123082019276377",
     "run": "53019371716"
+  },
+  {
+    "slug": "030-mitos-e-verdades-obesidade",
+    "post": "posts/sexta-obesidade-mitos.json",
+    "data": "2027-01-01",
+    "quando": "2027-01-01T14:52:00Z",
+    "media_id": "18218195794367334",
+    "run": "53154346659"
   }
 ]
